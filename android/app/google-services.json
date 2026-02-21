@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "662288932644",
+    "project_id": "healthy-food-app-61138",
+    "storage_bucket": "healthy-food-app-61138.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:662288932644:android:a7666169b80cfd794c1db1",
+        "android_client_info": {
+          "package_name": "com.example.healthy_food_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCWlgwtXWEEc702SzkFz64bFk4-JFCrH6c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
